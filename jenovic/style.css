@@ -1,0 +1,115 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Verdana", sans-serif;
+}
+
+body {
+    background-color: #fdf6f0; /* fond clair, chaud */
+    color: #3b3b3b;
+    line-height: 1.7;
+}
+
+/* CONTENEUR */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* HERO */
+.hero {
+    height: 80vh;
+    background: linear-gradient(135deg, #fcbf49, #e07a5f); /* tons chauds */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+}
+
+.hero h1 {
+    font-family: "Georgia", serif;
+    font-size: 3rem;
+    letter-spacing: 1px;
+}
+
+.hero p {
+    margin-top: 15px;
+    font-size: 1.2rem;
+    font-style: italic;
+}
+
+/* SECTIONS */
+section {
+    padding: 70px 0;
+}
+
+/* TITRES SECTIONS */
+h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    text-align: center;
+    color: #e07a5f;
+    font-family: "Trebuchet MS", sans-serif;
+}
+
+/* BIOGRAPHIE */
+.biography p {
+    margin-bottom: 20px;
+    font-size: 1.05rem;
+}
+
+/* GALERIE ORIGINAL */
+.gallery-layout {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.gallery-layout img {
+    flex: 1 1 30%; /* prend 30% de largeur mais s’adapte */
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-layout img:hover {
+    transform: scale(1.05) rotate(-1deg);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.35);
+}
+
+/* VISION */
+.vision {
+    background-color: #ffe8d6; /* fond doux différent du reste */
+    padding: 80px 0;
+    color: #3b3b3b;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #e07a5f;
+    color: #fff;
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .gallery-layout img {
+        flex: 1 1 100%;
+        height: 250px;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+}
